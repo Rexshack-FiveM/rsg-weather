@@ -1,0 +1,16 @@
+{
+  "err_no_perm": "Vous n'avez pas la permission",
+  "err_weather": "Météo inconnue. Utilisez : %s",
+  "err_time": "Utilisez /%s <heure 0-23> [minute 0-59]",
+  "err_real_mode": "L'heure suit l'horloge réelle. Mettez Config.Time.Mode sur 'scaled' pour la changer",
+  "weather_current": "La météo est %s. Types : %s",
+  "weather_set": "Météo réglée sur %s",
+  "time_current": "Il est %s",
+  "time_set": "Heure réglée sur %s",
+  "time_frozen_on": "Heure figée",
+  "time_frozen_off": "L'heure repart",
+  "weather_frozen_on": "Météo figée",
+  "weather_frozen_off": "La météo change à nouveau",
+  "blackout_on": "Coupure de courant activée",
+  "blackout_off": "Coupure de courant désactivée"
+}

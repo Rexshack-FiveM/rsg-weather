@@ -1,0 +1,16 @@
+{
+  "err_no_perm": "Je hebt geen toestemming",
+  "err_weather": "Onbekend weer. Kies uit: %s",
+  "err_time": "Gebruik /%s <uur 0-23> [minuut 0-59]",
+  "err_real_mode": "De tijd volgt de echte klok. Zet Config.Time.Mode op 'scaled' om dit te wijzigen",
+  "weather_current": "Het weer is %s. Types: %s",
+  "weather_set": "Weer ingesteld op %s",
+  "time_current": "Het is %s",
+  "time_set": "Tijd ingesteld op %s",
+  "time_frozen_on": "Tijd bevroren",
+  "time_frozen_off": "Tijd loopt weer",
+  "weather_frozen_on": "Weer bevroren",
+  "weather_frozen_off": "Weer verandert weer",
+  "blackout_on": "Stroomuitval aan",
+  "blackout_off": "Stroomuitval uit"
+}

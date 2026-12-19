@@ -1,0 +1,16 @@
+{
+  "err_no_perm": "Δεν έχεις άδεια",
+  "err_weather": "Άγνωστος καιρός. Χρησιμοποίησε: %s",
+  "err_time": "Χρησιμοποίησε /%s <ώρα 0-23> [λεπτά 0-59]",
+  "err_real_mode": "Η ώρα ακολουθεί το πραγματικό ρολόι. Βάλε Config.Time.Mode σε 'scaled' για αλλαγή",
+  "weather_current": "Ο καιρός είναι %s. Τύποι: %s",
+  "weather_set": "Ο καιρός άλλαξε σε %s",
+  "time_current": "Η ώρα είναι %s",
+  "time_set": "Η ώρα ορίστηκε σε %s",
+  "time_frozen_on": "Η ώρα πάγωσε",
+  "time_frozen_off": "Η ώρα τρέχει ξανά",
+  "weather_frozen_on": "Ο καιρός πάγωσε",
+  "weather_frozen_off": "Ο καιρός αλλάζει ξανά",
+  "blackout_on": "Μπλακ άουτ ενεργό",
+  "blackout_off": "Μπλακ άουτ ανενεργό"
+}

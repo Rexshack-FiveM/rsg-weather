@@ -1,0 +1,16 @@
+{
+  "err_no_perm": "権限がありません",
+  "err_weather": "不明な天気です。次から選んでください: %s",
+  "err_time": "/%s <時 0-23> [分 0-59] の形式で使ってください",
+  "err_real_mode": "時刻は実際の時計に従っています。変更するには Config.Time.Mode を 'scaled' にしてください",
+  "weather_current": "現在の天気は %s です。種類: %s",
+  "weather_set": "天気を %s に設定しました",
+  "time_current": "現在の時刻は %s です",
+  "time_set": "時刻を %s に設定しました",
+  "time_frozen_on": "時間を停止しました",
+  "time_frozen_off": "時間が再び進みます",
+  "weather_frozen_on": "天気を固定しました",
+  "weather_frozen_off": "天気が再び変わります",
+  "blackout_on": "停電をオンにしました",
+  "blackout_off": "停電をオフにしました"
+}

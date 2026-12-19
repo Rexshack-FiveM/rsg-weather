@@ -1,0 +1,16 @@
+{
+  "err_no_perm": "Você não tem permissão",
+  "err_weather": "Clima desconhecido. Use um destes: %s",
+  "err_time": "Use /%s <hora 0-23> [minuto 0-59]",
+  "err_real_mode": "A hora segue o relógio real. Coloque Config.Time.Mode em 'scaled' para mudá-la",
+  "weather_current": "O clima é %s. Tipos: %s",
+  "weather_set": "Clima definido para %s",
+  "time_current": "São %s",
+  "time_set": "Hora definida para %s",
+  "time_frozen_on": "Hora congelada",
+  "time_frozen_off": "A hora voltou a correr",
+  "weather_frozen_on": "Clima congelado",
+  "weather_frozen_off": "O clima volta a mudar",
+  "blackout_on": "Apagão ativado",
+  "blackout_off": "Apagão desativado"
+}

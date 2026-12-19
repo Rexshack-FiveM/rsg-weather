@@ -1,0 +1,16 @@
+{
+  "err_no_perm": "You do not have permission",
+  "err_weather": "Unknown weather. Use one of: %s",
+  "err_time": "Use /%s <hour 0-23> [minute 0-59]",
+  "err_real_mode": "Time follows the real clock. Set Config.Time.Mode to 'scaled' to change it",
+  "weather_current": "Weather is %s. Types: %s",
+  "weather_set": "Weather set to %s",
+  "time_current": "Time is %s",
+  "time_set": "Time set to %s",
+  "time_frozen_on": "Time frozen",
+  "time_frozen_off": "Time running again",
+  "weather_frozen_on": "Weather frozen",
+  "weather_frozen_off": "Weather changes again",
+  "blackout_on": "Blackout on",
+  "blackout_off": "Blackout off"
+}

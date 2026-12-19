@@ -1,0 +1,16 @@
+{
+  "err_no_perm": "Dir fehlt die Berechtigung",
+  "err_weather": "Unbekanntes Wetter. Nutze: %s",
+  "err_time": "Nutze /%s <Stunde 0-23> [Minute 0-59]",
+  "err_real_mode": "Die Zeit folgt der echten Uhr. Stelle Config.Time.Mode auf 'scaled', um sie zu ändern",
+  "weather_current": "Wetter ist %s. Typen: %s",
+  "weather_set": "Wetter auf %s gesetzt",
+  "time_current": "Es ist %s Uhr",
+  "time_set": "Zeit auf %s gesetzt",
+  "time_frozen_on": "Zeit eingefroren",
+  "time_frozen_off": "Zeit läuft wieder",
+  "weather_frozen_on": "Wetter eingefroren",
+  "weather_frozen_off": "Wetter ändert sich wieder",
+  "blackout_on": "Stromausfall an",
+  "blackout_off": "Stromausfall aus"
+}

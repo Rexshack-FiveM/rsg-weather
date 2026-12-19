@@ -1,0 +1,16 @@
+{
+  "err_no_perm": "Nu ai permisiunea",
+  "err_weather": "Vreme necunoscută. Folosește: %s",
+  "err_time": "Folosește /%s <ora 0-23> [minut 0-59]",
+  "err_real_mode": "Ora urmează ceasul real. Setează Config.Time.Mode pe 'scaled' pentru a o schimba",
+  "weather_current": "Vremea este %s. Tipuri: %s",
+  "weather_set": "Vremea a fost setată la %s",
+  "time_current": "Este ora %s",
+  "time_set": "Ora a fost setată la %s",
+  "time_frozen_on": "Ora a fost înghețată",
+  "time_frozen_off": "Ora merge din nou",
+  "weather_frozen_on": "Vremea a fost înghețată",
+  "weather_frozen_off": "Vremea se schimbă din nou",
+  "blackout_on": "Pană de curent activată",
+  "blackout_off": "Pană de curent dezactivată"
+}

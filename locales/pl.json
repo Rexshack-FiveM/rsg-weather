@@ -1,0 +1,16 @@
+{
+  "err_no_perm": "Nie masz uprawnień",
+  "err_weather": "Nieznana pogoda. Użyj: %s",
+  "err_time": "Użyj /%s <godzina 0-23> [minuta 0-59]",
+  "err_real_mode": "Czas podąża za prawdziwym zegarem. Ustaw Config.Time.Mode na 'scaled', aby go zmienić",
+  "weather_current": "Pogoda: %s. Typy: %s",
+  "weather_set": "Ustawiono pogodę: %s",
+  "time_current": "Jest %s",
+  "time_set": "Ustawiono czas: %s",
+  "time_frozen_on": "Czas zatrzymany",
+  "time_frozen_off": "Czas znów płynie",
+  "weather_frozen_on": "Pogoda zatrzymana",
+  "weather_frozen_off": "Pogoda znów się zmienia",
+  "blackout_on": "Blackout włączony",
+  "blackout_off": "Blackout wyłączony"
+}
